@@ -3,9 +3,26 @@
   "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Data by deepseek.ai (https://deepseek.ai/deepseek-data)",
   "docs": "https://deepseek.ai/deepseek-data",
-  "lastChecked": "2026-11-22",
+  "lastChecked": "2026-12-25",
   "source": "https://api-docs.deepseek.com/updates/",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "title": "Image search in the Search API",
+      "summary": "The Search API can now find images from a text description or from an example image. Results contain images and text, and the price is the same as for text search.",
+      "source": "https://api-docs.deepseek.com/updates/",
+      "coverage": "https://deepseek.ai/blog/deepseek-image-search"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "DeepSeek-V4.1-Flash-1214 replaces V4.1-Flash-1017",
+      "apiNames": [
+        "deepseek-flash"
+      ],
+      "summary": "The model behind deepseek-flash is upgraded to DeepSeek-V4.1-Flash-1214, on the web, in the app and in the API. DeepSeek reports faster task completion through parallel tool calls and better computer use. The way you call it and the price stay the same.",
+      "source": "https://api-docs.deepseek.com/updates/",
+      "coverage": null
+    },
     {
       "date": "2026-11-13",
       "title": "Full application API suite for deepseek-flash",
