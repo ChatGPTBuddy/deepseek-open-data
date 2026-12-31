@@ -318,11 +318,11 @@
       "model": "Gemini 3.8 Flash",
       "vendor": "Google",
       "current": true,
-      "input": 0.75,
-      "cachedInput": 0.075,
-      "output": 3.75,
+      "input": 1.5,
+      "cachedInput": 0.15,
+      "output": 7.5,
       "longContext": null,
-      "note": "Price until 31 December 2026; doubles to $1.50 / $7.50 from 1 January 2027.",
+      "note": "Price from 1 January 2027. Until 31 December 2026: $0.75 / $3.75.",
       "source": "https://ai.google.dev/pricing"
     }
   ]
